@@ -1,0 +1,1 @@
+Scaffold-DbContext -Connection Name=ConnectionStringsFrs -Provider Microsoft.EntityFrameworkCore.SqlServer -OutputDir DatabaseFrsEntities -Project Q3.FRS.PERSISTENCE -ContextDir DatabaseFrs -Context FrsDbContext -Force
